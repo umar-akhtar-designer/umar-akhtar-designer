@@ -225,7 +225,7 @@ I'm continuously improving my technical foundation through:
 
 `2022 — 2026`
 
-**CGPA: 3.38 / 4.00**
+**CGPA: 3.39 / 4.00**
 
 Relevant areas:
 
