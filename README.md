@@ -1,8 +1,6 @@
 <!-- HEADER BANNER -->
 <div align="center">
 
-<img src="confetti.svg" width="100%" alt="Congratulations confetti"/>
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Umar%20Akhtar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Developer%20%C2%B7%20Stanford%20PAI%20Instructor%20%C2%B7%20Hackathon%20Mentor&descSize=17&descAlignY=60" width="100%" alt="Umar Akhtar banner"/>
 
