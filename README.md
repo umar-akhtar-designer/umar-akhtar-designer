@@ -3,12 +3,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Umar%20Akhtar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Developer%20%C2%B7%20Stanford%20PAI%20Instructor%20%C2%B7%20Hackathon%20Mentor&descSize=17&descAlignY=60" width="100%" alt="Umar Akhtar banner"/>
 
-<a href="https://github.com/umar-akhtar-designer">
-  <img src="https://github.com/umar-akhtar-designer.png" width="130" style="border-radius:50%" alt="Umar Akhtar"/>
-</a>
-
-<br/>
-
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4FC3F7&center=true&vCenter=true&width=700&lines=Building+AI+products+that+actually+work;Instructor+(Section+Leader)+%40+Stanford+University;10%2B+international+hackathons;Mentor+%7C+Judge+%7C+Guest+Speaker;Python+%7C+Machine+Learning+%7C+LLMs+%7C+React" alt="Typing SVG"/>
 </a>
@@ -26,18 +20,47 @@
 
 ---
 
-## 👋 About Me
-
-I'm an **AI/ML developer and Computer Science graduate** from Pakistan. I build practical AI products, teach machine learning, and mentor teams at international hackathons.
-
-|  |  |
-|---|---|
-| 🎓 **Teaching** | Instructor (Section Leader), **Probability for AI** at **Stanford University** |
-| 📚 **Harvard** | CS50 Introduction to Programming with Python, CS50x Introduction to Computer Science, Aspire Leaders Program (featured by Harvard Online) |
-| 🏆 **Hackathons** | **10+** international hackathons: AMD Developer Hackathon, AI Factory, Vultr Agent Rush, NASA Space Apps and more |
-| 🤝 **Mentor & Judge** | Ericsson Sustainability Challenge 🇦🇪 · Open Agent Hackathon 🇺🇸 · Cutie Hack 🇺🇸 · Oslo Sprint 🇳🇴 · Beyond Barriers 🇬🇧 · Judge at Arbiter Hacks V1 and the Global AI Builder's Challenge |
-| 🎤 **Guest Speaker** | Led a university session, *Implementing a Mini Machine Learning Project* (Logistic Regression, ~93% test accuracy) |
-| 🛰️ **NASA** | Galactic Problem Solver, NASA Space Apps Challenge 2026 |
+<pre>
+                                                              
+                         ++**#####*##***                      
+                    +*###%%%%%%%#%######%%%##+                <b>umar@akhtar ───────────────────────────────────────</b>
+                +##%%####%%%%%%%%%%%%%%#*#%%%%##*             Role ........ AI/ML Developer
+              +#%####%#####%%%%%%%###%%%%#####%%##+           Teaching .... Instructor (Section Leader)
+            *%%#%###%%%%@@@%%%#%##%%%%%#%%@%#####**#+                       Probability for AI @ Stanford
+           #*###%#%@@@@@@@@@%%%%#%%%@@%#%%@%%%####**#*        Education ... BS Computer Science, GCUF
+         **##*##%@@@@@%%%%%@%@%#%%#@@@@@##@@%%%%*#*****       CGPA ........ 3.39 / 4.00
+        *#%+#*%@@@@@@@@%%%%@@@@@@%%#@@@@@#%@%%%####*#*#*      Harvard ..... CS50P, CS50x, Aspire Leaders
+        %##**%@@@@@@@%@%#%%%#%%@@%@%#@@%@%#@@%%%*###*#*#      Hackathons .. 10+ international
+       *##%%#@@@@#++++===+#++===+#%#++**%#%%@@@%%###*#*##     NASA ........ Galactic Problem Solver 2026
+       ###@%%@@%#+-;-----===--;;;=%=-==*#=@*#%%%#%%*%#*##     
+       ##%%@@%*=-;::::::::;;;;;;-=-----*-=-;=+***#@%%####+    <b>Mentor / Judge / Speaker ──────────────────────────</b>
+       ##%%@%*-:,::::::::,,,,,:::::::::,,,,,,:;-=+==%@%##     USA ......... Open Agent Hackathon, Cutie Hack
+       +%%@@-:,,,,,:;-==--;::::,.:::::;,::,,,,.....:=%###     UAE ......... Ericsson Sustainability Challenge
+        %@@*,,,,-+###%@@%@#*+=;:,:++=*%%%#%##*=-,..,:#%#      Norway ...... Oslo Sprint Hackathon
+        *@@=,,:;-;;-===*#**++=;:,,;=+**##*+=-::;:..,,#%#      UK .......... Beyond Barriers, Kingston Univ.
+        =%%;,:;-=+**+%%#*##++=;:,,;=+##+%%#*-+-;;,..,#%*      Judge ....... Arbiter Hacks V1
+      -:;+%,,,:;-============-:,.,;-==+++===---;:,...##=;                   Global AI Builder&#x27;s Challenge
+     ;=-:;*,,,,::::;;;;;;-;--:,,..,:;;--;;;;::,,,,...*,:-=-   Speaker ..... Mini ML Project (~93% acc.)
+     :+,:-=,,,,,,,,::::::::;::,,...,,,,::::,,.,......-:.;=;   
+      -:=+;:,,,,,,,,,,,:::;;:,,,...,,,,,,,,,,......,,*;:,-    <b>Stack ─────────────────────────────────────────────</b>
+      ;,+=;::::,,,,,,,:::;::,,,,....,::::,,,..,,..,,:;=-:;    Languages ... Python, JavaScript, PHP, SQL
+       :,:-:::::::,,:::;;;;-=-;;::=-::;::,,,,,,,,,,:-;;,:     AI/ML ....... scikit-learn, TensorFlow, Keras,
+        ,:;;::::::::::;;:;-=----;:;-:,:;::,,,,,,,,,:;,.,                    Pandas, NumPy, NLP, LLMs
+         ;;-::::::::::;::;;--;:;;::::,,,:,,,,,,,,,:;,.:       Web ......... React, Node.js, FastAPI
+            -:::::::;;-;::;;-;;;;:::,,:;::,,,,,,,,:           
+             :::::::;-+*#*+***++++++*+*=;:,,.,,,,,            <b>Projects ──────────────────────────────────────────</b>
+              ;:::::;;--;;--;;:;:::::;;--;,,,,,,,=            Latest ...... MarketPulse AI (AMD Act III)
+               ;;;;;;;;;;;;--===-;:::,:::::,,,,:;             Also ........ EduSense AI, Engineering Studio AI
+               ;-;;;;;;;;;;;;;--;;::::::::::::;:-                           BizFlow AI, EcoLens AI, FORGE
+               ;;-=-;;::::::::::,,,,,,,,,,:;;;:,-             
+               ;:;-++=-::::::::,,,,,,.,,:-=-:,,,-             <b>Contact ───────────────────────────────────────────</b>
+               ;:;;-=++++=---;;;-;;;;;-===;::,,.-             Email ....... <a href="mailto:akhtarumar11223@gmail.com">akhtarumar11223@gmail.com</a>
+               ;::;;--==+**#*******+++=--;::,,,.;             LinkedIn .... <a href="https://www.linkedin.com/in/umar-akhtar-designer/">umar-akhtar-designer</a>
+                                                              Portfolio ... <a href="https://umar-akhtar.netlify.app/">umar-akhtar.netlify.app</a>
+                                                              Repos ....... 35
+                                                              
+                                                              
+</pre>
 
 ---
 
