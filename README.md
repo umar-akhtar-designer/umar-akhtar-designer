@@ -21,44 +21,55 @@
 ---
 
 <pre>
-                                                              
-                      ,,.,::;-;:-;;                           <b>umar@akhtar ───────────────────────────────────────</b>
-                  :,,,,;-:..,-~=~-;~~,...                     Role ........ AI/ML Developer
-              :,,..,,..,,,:--;,,;~-:,--.....                  Teaching .... Instructor (Section Leader)
-            .,,.,,:;:::,,:,,,;~~--~-;--~:......                             Probability for AI @ Stanford
-           ,..........,:;--;-;;:,......:-........             Education ... BS Computer Science, GCUF
-          :......,,,,,,:,................,........            CGPA ........ 3.39 / 4.00
-         ..........,,,:,,..........................           Harvard ..... CS50P, CS50x, Aspire Leaders
-        .........,,,..,,,,,..;+xxx**=--;;;,........,          Hackathons .. 10+ international
-        ........,..:~+*ooooxx#%%####ox+====~;::.....          NASA ........ Galactic Problem Solver 2026
-       .........,-+*xxx****xooxxx***+==++++=~:,;:....         
-       ........;=+*********xxxxxxoooxx*+++++=;..::,..         <b>Mentor / Judge / Speaker ──────────────────────────</b>
-       .....;;,-=*oo#%%%%%%##%%%o#ooxoox***+*+-...:,          USA ......... Open Agent Hackathon, Cutie Hack
-        ...~*+-:;;;:::,,;~+oo##o;;......,.,:~*x+....          UAE ......... Ericsson Sustainability Challenge
-        ..:*+~::;;;;::,..:;=*ox=;,,,;=++~=~--=+*:...          Norway ...... Oslo Sprint Hackathon
-        ..:++-;==-~~-~-;;,,;#@x-:-~~-~-;;:-=~-+*:..           UK .......... Beyond Barriers, Kingston Univ.
-         .,===+-,.+=..*x;=:;*#x~~+~x+::++,;=**+*;...          Judge ....... Arbiter Hacks V1
-         ..==*ox=--~-=+**=--*oo=~+xx*+==+*o#oo*+;.=%*~-                     Global AI Builder&#x27;s Challenge
-      -*x~.=+xxo###%####x~-~x%#+~~o%##%%%####x*~;;oo+xx       Speaker ..... Mini ML Project (~93% acc.)
-     -+=*+;-=+o##%%%%%%#+;-*#@o*~-=#@%%%%%#ooo*~;;-#x#o       
-     =o+%=,;-+*o###%%%%%++=+%@#*+x=o%%%%%#oxx*=;:*o*%#-       <b>Stack ─────────────────────────────────────────────</b>
-      #oo++:;-=xoooo#%%#=;..:-:..:;o###ooox*+~-::x%xo=        Languages ... Python, JavaScript, PHP, SQL
-       *o*+::-==+*xxx##x*==~~;-+~+ooo#ooxx*+==-;;o#**         AI/ML ....... scikit-learn, TensorFlow, Keras,
-        *+x=;-~==+*xo#o*+=~=xxoo*~~~=+ooxx++*=~;+%#+                        Pandas, NumPy, NLP, LLMs
-         =xx;-=+++***~;;~;:-~=~-;;--:,;=x*+x*+=;              Web ......... React, Node.js, FastAPI
-             -+**=+**+=;:;~=*****+=-~=**x+=x*+=               
-              ~=++==*oo*=+~~=+++=~+**ox*+~=+==:               <b>Projects ──────────────────────────────────────────</b>
-               -==~--===~~~~~---~~=+=+*+--~~-;                Latest ...... MarketPulse AI (AMD Act III)
-                ;-~~~+****xo###%#o#oo#x~~~;,-=                Also ........ EduSense AI, Engineering Studio AI
-                ;=;:;-+xoo###%%%%####+;;:,,~*~                              BizFlow AI, EcoLens AI, FORGE
-                 +=;,,:;=+=~=+*+===-;,..,;+x*~                
-                 ~++~;:,,,,,,..,,,,...,:-+xx+~@               <b>Contact ───────────────────────────────────────────</b>
-                 ~=+++-;;:,,.......,,,;=*oxx+;@@              Email ....... <a href="mailto:akhtarumar11223@gmail.com">akhtarumar11223@gmail.com</a>
-                =x~***+-;-~~==~-;;-;;-=xoox*=+@@*..           LinkedIn .... <a href="https://www.linkedin.com/in/umar-akhtar-designer/">umar-akhtar-designer</a>
-               .##-+xxx*~-~-~*+-;~~~~=xooox=*@@@o..,,,        Portfolio ... <a href="https://umar-akhtar.netlify.app/">umar-akhtar.netlify.app</a>
-             ;,,@@x~xooo+=+++~-~=++==*###x*%@@@@x,:;;-::,     Repos ....... 35
-         ----::;@@@#=+o#x+*xoooooo*+x##xx%@@@@@@=        ;-   
-   ;----~~~~-;-;@@%@@#*x##xx*xxxxxx##oo@@@@@@@@@              
+                            ~~-;;:;;--;:;--                            
+                      ~::,,,,,,,,,,::::;::,,..,,;-                     
+                  ;,::,:,,,::,:,.....,,,.,:::,,..,,:,-                 
+               ,.,..,,::,:,,,...,,,,,..,....:;:..,..,:,,-              
+             ::.:,,,,,,::::,..,......,::,,,...,;;,,:,.,:,:             
+           ..,,..,,,,:,,,,,,,,:::::,.,..,.,:,....:;,::,,::,:           
+         ;,.,,..,,...............,,,::,..,,,,,.....,:,:::::,,          
+       ;.:::,,,.,......,......,.,,.,:......,:,....,.,:::,;;:,,         <b>umar@akhtar ───────────────────────────────────────</b>
+      .;,:.:::,........,.,........,..:,......,:....,,..:,:;:::,        Role ........ AI/ML Developer
+     ...:;,;............,.............,,......:,..,..,:.::::::::       Teaching .... Instructor (Section Leader)
+    :..::;:,...........................,.......:......,;,:,:::;,,                    Probability for AI @ Stanford
+    ,,,,,:.......,,,::::;;,.:,;;;:,....::::,..,,,......,:.::;.::,;     Education ... BS Computer Science, GCUF
+   -.,,.........,---~~=~~~-::--~===~;..-----:,-.,,.....,.::,,,;:.,     CGPA ........ 3.39 / 4.00
+   ;,,,........:-+*++==~~~-~~~==++++-.-==~--,:~.:;,,,,.:..::..;,:,-    Harvard ..... CS50P, CS50x, Aspire Leaders
+   ;,,......:;~=*xx*x**x***+++++++==~~=+==+-;=--=+~;-::;,....,,::,-    Hackathons .. 10+ international
+   -.,.....:-*xooooxxooox###ooxxxx*****x*+++oooo#ox*+=--:.~,...,,,     NASA ........ Galactic Problem Solver 2026
+   -.,....:~o##ooo##oxxox*o##%o##o##ooooo#o%#%%###ooooxoo#o+,..,,,     
+    .....;o#####ox+-;;:::;;;~*~*x+#%*=++++-=+~=+*+xo#%@@%@%#+..,,;     <b>Mentor / Judge / Speaker ──────────────────────────</b>
+    :....+#oo#o-,,...........,:;~+o#*::;;:........,,;-=#@%%#o...,      USA ......... Open Agent Hackathon, Cutie Hack
+     ....o#oox~~=++=--:,...,,,,:~*xoo=;;:,,....:-~=**++*##%#o...:      UAE ......... Ericsson Sustainability Challenge
+     ,..,%#x*=~~;;:,,.:,,,..,,,;~+x%#=;:,,.....,:;~=~*+*###%o...:      Norway ...... Oslo Sprint Hackathon
+  *o+:..-%#x+~;,,..;:....~:.,:.,=*x#o~:;,...-....=;.;:~=*#%%o...       UK .......... Beyond Barriers, Kingston Univ.
+ *:;*+~.+##o*+~~~-;;;;;::::::,:~**o%%+;;:::,,:;;---=x+++o%%#%.:;*%x    Judge ....... Arbiter Hacks V1
+;*,;o++:xo#oxxx**+=~~~~~--;--;-+oxo@@#+=~-;;;----~=+xxooo%%#%,ox*-,o                 Global AI Builder&#x27;s Challenge
+:x,+o+-:ox#####ooxx**++==+++--~*xx#%@%#xx**+~~~=+*oooo%%#%%##-*x#=:#   Speaker ..... Mini ML Project (~93% acc.)
+ *:o~:.:#xoo#ooooooxoxxxx*+=-=*oo##@@%oxo**+*++*+*o###%%%%%o#:*o%*;#   
+  *o;.,xxxxoxox##%%#o##x*++--=##ox%@@@%*x***++xxoooooo##%%#xx-~=*o==   <b>Stack ─────────────────────────────────────────────</b>
+  +o+.:-x*xxxx##o###ooox+~-o#ox*xx#@@@@%%-~==*xxooo##oo#ooox**-:x*x    Languages ... Python, JavaScript, PHP, SQL
+   o*#o~=*x*xxxxx#o#ox*+-;~=~;:;~~+x*;-=x+;-~=++xxoooooxxox*-+=x#o     AI/ML ....... scikit-learn, TensorFlow, Keras,
+    @#+=~xx***xxoxxox*+~=+-:.,;:,,;==:.,~+=--~=+xxxoxoxxoo*+xo%##                    Pandas, NumPy, NLP, LLMs
+     o#ox+o***x*xoxx*==*xx*=~;;;~--=++xooo**=~+**xxooooxxx*+x#%@       Web ......... React, Node.js, FastAPI
+       -:-xo**xxxxxx+*====~=~;-===;~++*++***x*+xooooooooxx*+##+        
+          *oxxxxoox*-~;;=x*=~~;-~~===++o#o+;-=+xoo##ooo#xo:            <b>Projects ──────────────────────────────────────────</b>
+          ;ooxxxxo#*--,............,.....;,.:-~xxx#oooooo=             Latest ...... MarketPulse AI (AMD Act III)
+           ~xxxoxxxx=;;:;;;;--==+~=+*x*+-;;..,-xooxooooo*              Also ........ EduSense AI, Engineering Studio AI
+            ~*xx*=+~~~=+=++~-;;:;---~+*o#o*=~;-~+xxxxox+                             BizFlow AI, EcoLens AI, FORGE
+             -=**+==+==~=+==~--;,,;~~+**+x**==~~==+**++~               
+             =+;~~=+=*+=+++=~==~--~==+=+*+++=+==~~+~-=%~               <b>Contact ───────────────────────────────────────────</b>
+              o+;:--=*oox*oxox+*xxo#oooox#xxxx*=~--;=o%-               Email ....... <a href="mailto:akhtarumar11223@gmail.com">akhtarumar11223@gmail.com</a>
+              o*+~,,:-=o##oooo#oo%##%%%%#%%%#+~;::-+x#%-               LinkedIn .... <a href="https://www.linkedin.com/in/umar-akhtar-designer/">umar-akhtar-designer</a>
+              #x+=;,.,:;~+==****xx*xoxx*xox=-;,.:-=*x#%-               Portfolio ... <a href="https://umar-akhtar.netlify.app/">umar-akhtar.netlify.app</a>
+              #ox+=-:,....:;;;--=~-;~~-~-~;,.,,;-~+xo#%~               Repos ....... 35
+              #o*++~-;::,.................,;;;-~++*xo#%=               
+             =#xx+++==-;-;;::,,...,,:;;;-~===~+=++x*x#%x               
+             xox**+===+~~---~~-:;;-~==*xx**++++=++*xooo%               
+             #ox***++====~----=+=+xo*****xx*==+++**xooo##              
+                                                                       
+                                                                       
+                                                                       
 </pre>
 
 ---
