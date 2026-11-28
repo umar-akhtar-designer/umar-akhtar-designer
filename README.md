@@ -1,7 +1,6 @@
 <!-- HEADER BANNER -->
 <div align="center">
 
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Umar%20Akhtar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Developer%20%C2%B7%20Stanford%20PAI%20Instructor%20%C2%B7%20Hackathon%20Mentor&descSize=17&descAlignY=60" width="100%" alt="Umar Akhtar banner"/>
 
 <a href="https://git.io/typing-svg">
@@ -21,74 +20,46 @@
 
 ---
 
-<table>
-<tr>
-<td valign="top">
-
-<img src="face.svg" width="368" alt="ASCII portrait of Umar Akhtar"/>
-
-</td>
-<td valign="top">
 <pre>
-<b>umar@akhtar</b>
-────────────────────────────────────
-
-Role ........ AI/ML Developer
-Focus ....... Machine Learning &amp; AI Agents
-Teaching .... Probability for AI
-              Instructor (Section Leader)
-              Stanford University
-
-Education ... BS Computer Science, GCUF
-CGPA ........ 3.39 / 4.00
-
-Harvard ..... CS50P, CS50x, Aspire Leaders
-Hackathons .. 10+ international
-NASA ........ Galactic Problem Solver 2026
-
-Mentor ...... Open Agent Hackathon (USA)
-              Cutie Hack, UC Riverside (USA)
-              Ericsson Hack for Earth (UAE)
-              Oslo Sprint Hackathon (Norway)
-              Beyond Barriers (UK)
-
-Judge ....... Arbiter Hacks V1
-              Global AI Builder&#x27;s Challenge
-
-Speaker ..... Mini ML Project
-              Student Placement Prediction
-
-────────────────────────────────────
-<b>Stack</b>
-────────────────────────────────────
-
-Languages ... Python, JavaScript, PHP, SQL
-AI/ML ....... scikit-learn, TensorFlow, Keras
-              Pandas, NumPy, NLP, LLMs
-Web ......... React, Node.js, FastAPI
-Database .... MySQL, MongoDB
-
-────────────────────────────────────
-<b>Projects</b>
-────────────────────────────────────
-
-Latest ...... MarketPulse AI
-Also ........ EduSense AI
-              Engineering Studio AI
-              BizFlow AI, EcoLens AI, FORGE
-
-────────────────────────────────────
-<b>Contact</b>
-────────────────────────────────────
-
-Email ....... <a href="mailto:akhtarumar11223@gmail.com">akhtarumar11223@gmail.com</a>
-LinkedIn .... <a href="https://www.linkedin.com/in/umar-akhtar-designer/">umar-akhtar-designer</a>
-Portfolio ... <a href="https://umar-akhtar.netlify.app/">umar-akhtar.netlify.app</a>
-GitHub ...... <a href="https://github.com/umar-akhtar-designer">github.com/umar-akhtar-designer</a>
+                                                              
+                      ,,.,::;-;:-;;                           <b>umar@akhtar ───────────────────────────────────────</b>
+                  :,,,,;-:..,-~=~-;~~,...                     Role ........ AI/ML Developer
+              :,,..,,..,,,:--;,,;~-:,--.....                  Teaching .... Instructor (Section Leader)
+            .,,.,,:;:::,,:,,,;~~--~-;--~:......                             Probability for AI @ Stanford
+           ,..........,:;--;-;;:,......:-........             Education ... BS Computer Science, GCUF
+          :......,,,,,,:,................,........            CGPA ........ 3.39 / 4.00
+         ..........,,,:,,..........................           Harvard ..... CS50P, CS50x, Aspire Leaders
+        .........,,,..,,,,,..;+xxx**=--;;;,........,          Hackathons .. 10+ international
+        ........,..:~+*ooooxx#%%####ox+====~;::.....          NASA ........ Galactic Problem Solver 2026
+       .........,-+*xxx****xooxxx***+==++++=~:,;:....         
+       ........;=+*********xxxxxxoooxx*+++++=;..::,..         <b>Mentor / Judge / Speaker ──────────────────────────</b>
+       .....;;,-=*oo#%%%%%%##%%%o#ooxoox***+*+-...:,          USA ......... Open Agent Hackathon, Cutie Hack
+        ...~*+-:;;;:::,,;~+oo##o;;......,.,:~*x+....          UAE ......... Ericsson Sustainability Challenge
+        ..:*+~::;;;;::,..:;=*ox=;,,,;=++~=~--=+*:...          Norway ...... Oslo Sprint Hackathon
+        ..:++-;==-~~-~-;;,,;#@x-:-~~-~-;;:-=~-+*:..           UK .......... Beyond Barriers, Kingston Univ.
+         .,===+-,.+=..*x;=:;*#x~~+~x+::++,;=**+*;...          Judge ....... Arbiter Hacks V1
+         ..==*ox=--~-=+**=--*oo=~+xx*+==+*o#oo*+;.=%*~-                     Global AI Builder&#x27;s Challenge
+      -*x~.=+xxo###%####x~-~x%#+~~o%##%%%####x*~;;oo+xx       Speaker ..... Mini ML Project (~93% acc.)
+     -+=*+;-=+o##%%%%%%#+;-*#@o*~-=#@%%%%%#ooo*~;;-#x#o       
+     =o+%=,;-+*o###%%%%%++=+%@#*+x=o%%%%%#oxx*=;:*o*%#-       <b>Stack ─────────────────────────────────────────────</b>
+      #oo++:;-=xoooo#%%#=;..:-:..:;o###ooox*+~-::x%xo=        Languages ... Python, JavaScript, PHP, SQL
+       *o*+::-==+*xxx##x*==~~;-+~+ooo#ooxx*+==-;;o#**         AI/ML ....... scikit-learn, TensorFlow, Keras,
+        *+x=;-~==+*xo#o*+=~=xxoo*~~~=+ooxx++*=~;+%#+                        Pandas, NumPy, NLP, LLMs
+         =xx;-=+++***~;;~;:-~=~-;;--:,;=x*+x*+=;              Web ......... React, Node.js, FastAPI
+             -+**=+**+=;:;~=*****+=-~=**x+=x*+=               
+              ~=++==*oo*=+~~=+++=~+**ox*+~=+==:               <b>Projects ──────────────────────────────────────────</b>
+               -==~--===~~~~~---~~=+=+*+--~~-;                Latest ...... MarketPulse AI (AMD Act III)
+                ;-~~~+****xo###%#o#oo#x~~~;,-=                Also ........ EduSense AI, Engineering Studio AI
+                ;=;:;-+xoo###%%%%####+;;:,,~*~                              BizFlow AI, EcoLens AI, FORGE
+                 +=;,,:;=+=~=+*+===-;,..,;+x*~                
+                 ~++~;:,,,,,,..,,,,...,:-+xx+~@               <b>Contact ───────────────────────────────────────────</b>
+                 ~=+++-;;:,,.......,,,;=*oxx+;@@              Email ....... <a href="mailto:akhtarumar11223@gmail.com">akhtarumar11223@gmail.com</a>
+                =x~***+-;-~~==~-;;-;;-=xoox*=+@@*..           LinkedIn .... <a href="https://www.linkedin.com/in/umar-akhtar-designer/">umar-akhtar-designer</a>
+               .##-+xxx*~-~-~*+-;~~~~=xooox=*@@@o..,,,        Portfolio ... <a href="https://umar-akhtar.netlify.app/">umar-akhtar.netlify.app</a>
+             ;,,@@x~xooo+=+++~-~=++==*###x*%@@@@x,:;;-::,     Repos ....... 35
+         ----::;@@@#=+o#x+*xoooooo*+x##xx%@@@@@@=        ;-   
+   ;----~~~~-;-;@@%@@#*x##xx*xxxxxx##oo@@@@@@@@@              
 </pre>
-</td>
-</tr>
-</table>
 
 ---
 
@@ -210,12 +181,10 @@ AI software engineer: describe a bug in plain words, and it reads the code, find
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=umar-akhtar-designer&theme=tokyonight&hide_border=true&border_radius=12&card_width=900" width="100%" alt="GitHub streak"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=umar-akhtar-designer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umar-akhtar-designer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=umar-akhtar-designer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umar-akhtar-designer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=umar-akhtar-designer&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
+<img src="https://streak-stats.demolab.com?user=umar-akhtar-designer&theme=tokyonight&hide_border=true" alt="Streak stats"/>
 
 </div>
 
