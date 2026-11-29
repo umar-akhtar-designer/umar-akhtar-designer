@@ -59,7 +59,7 @@
 
 ---
 
-##  Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -82,20 +82,20 @@
 
 ---
 
-##  Recognition & Milestones
+## 🏅 Recognition & Milestones
 
 | | |
 |---|---|
-|  **Stanford University** | Instructor (Section Leader), Probability for AI |
-|  **Harvard** | CS50P and CS50x certificates, Aspire Leaders Program 2026 (Harvard Business School), featured by Harvard Online |
-|  **NASA** | Galactic Problem Solver, NASA Space Apps Challenge 2026 |
-|  **Mentor** | Open Agent Hackathon 🇺🇸 · Cutie Hack, UC Riverside 🇺🇸 · Ericsson Sustainability Challenge 🇦🇪 · Oslo Sprint 🇳🇴 · Beyond Barriers, Kingston University 🇬🇧 |
-|  **Judge** | Arbiter Hacks V1 · Global AI Builder's Challenge 2026 |
-|  **Guest speaker** | *Implementing a Mini Machine Learning Project* for university students (~93% test accuracy) |
+| 🎓 **Stanford University** | Instructor (Section Leader), Probability for AI |
+| 🏛️ **Harvard** | CS50P and CS50x certificates, Aspire Leaders Program 2026 (Harvard Business School), featured by Harvard Online |
+| 🛰️ **NASA** | Galactic Problem Solver, NASA Space Apps Challenge 2026 |
+| 🤝 **Mentor** | Open Agent Hackathon 🇺🇸 · Cutie Hack, UC Riverside 🇺🇸 · Ericsson Sustainability Challenge 🇦🇪 · Oslo Sprint 🇳🇴 · Beyond Barriers, Kingston University 🇬🇧 |
+| ⚖️ **Judge** | Arbiter Hacks V1 · Global AI Builder's Challenge 2026 |
+| 🎤 **Guest speaker** | *Implementing a Mini Machine Learning Project* for university students (~93% test accuracy) |
 
 ---
 
-##  Hackathons & Competitions
+## 🌍 Hackathons & Competitions
 
 <div align="center">
 
@@ -111,15 +111,15 @@
 
 ---
 
-##  Teaching & Learning in Public
+## 🎓 Teaching & Learning in Public
 
--  [Implementing a Mini Machine Learning Project](https://github.com/umar-akhtar-designer/Implementing-a-mini-machine-learning-project): Student Placement Prediction (Logistic Regression), built live with university students
--  [Your First Sentiment Classifier](https://github.com/umar-akhtar-designer/your-first-sentiment-classifier): IMDB review classification with CountVectorizer and Logistic Regression
--  [Monopoly Square Simulation](https://github.com/umar-akhtar-designer/Which-Monopoly-square-do-players-land-on-most-): simulating turns from the official rules, tested on 200,000 hidden turns
+- 🧪 [Implementing a Mini Machine Learning Project](https://github.com/umar-akhtar-designer/Implementing-a-mini-machine-learning-project): Student Placement Prediction (Logistic Regression), built live with university students
+- 💬 [Your First Sentiment Classifier](https://github.com/umar-akhtar-designer/your-first-sentiment-classifier): IMDB review classification with CountVectorizer and Logistic Regression
+- 🎲 [Monopoly Square Simulation](https://github.com/umar-akhtar-designer/Which-Monopoly-square-do-players-land-on-most-): simulating turns from the official rules, tested on 200,000 hidden turns
 
 ---
 
-##  GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -128,20 +128,24 @@
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=umar-akhtar-designer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umar-akhtar-designer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=umar-akhtar-designer&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
+<img src="https://ghchart.rshah.org/36BCF7/umar-akhtar-designer" width="100%" alt="GitHub contribution chart"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=umar-akhtar-designer&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=10" width="100%" alt="GitHub trophies"/>
+![Pull Shark](https://img.shields.io/badge/GitHub-Pull%20Shark-0A66C2?style=for-the-badge&logo=github&logoColor=white)
+![YOLO](https://img.shields.io/badge/GitHub-YOLO-8957E5?style=for-the-badge&logo=github&logoColor=white)
+![Developer Program](https://img.shields.io/badge/GitHub-Developer%20Program%20Member-181717?style=for-the-badge&logo=github&logoColor=white)
+![Stanford](https://img.shields.io/badge/Stanford-PAI%20Instructor-8C1515?style=for-the-badge)
+![NASA](https://img.shields.io/badge/NASA-Galactic%20Problem%20Solver-0B3D91?style=for-the-badge&logo=nasa&logoColor=white)
 
 </div>
 
 ---
 
-##  Experience
+## 💼 Experience
 
 | Role | Where | When |
 |---|---|---|
 | AI Agent Developer (Intern) | Barakah TechLabs | Oct 2026 |
-| Software Developer (Web & AI/ML) | WeblyPro | Sep 2023 – Present |
+| Software Developer (Web & AI/ML) | [WeblyPro](https://www.weblypro.site) | Sep 2023 – Present |
 | UI/UX Designer | Softnixt Solutions | Feb 2026 – Sep 2026 |
 | Social Media Manager | Future Career Hub | Oct 2024 – Dec 2025 |
 
@@ -149,11 +153,11 @@
 
 ---
 
-##  Currently
+## 🎯 Currently
 
--  Deepening my work in machine learning, deep learning and AI agents
--  Practicing data structures and algorithms on LeetCode
--  Open to AI/ML roles, research collaborations, and speaking, mentoring or judging invitations
+- 🔭 Deepening my work in machine learning, deep learning and AI agents
+- 🌱 Practicing data structures and algorithms on LeetCode
+- 🤝 Open to AI/ML roles, research collaborations, and speaking, mentoring or judging invitations
 
 <div align="center">
 
