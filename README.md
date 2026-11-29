@@ -141,7 +141,7 @@
 | Role | Where | When |
 |---|---|---|
 | AI Agent Developer (Intern) | Barakah TechLabs | Oct 2026 |
-| Software Developer (Web & AI/ML) | [WeblyPro](https://www.weblypro.site) | Sep 2023 – Present |
+| Software Developer (Web & AI/ML) | [WeblyPro] | Sep 2023 – Present |
 | UI/UX Designer | Softnixt Solutions | Feb 2026 – Sep 2026 |
 | Social Media Manager | Future Career Hub | Oct 2024 – Dec 2025 |
 
