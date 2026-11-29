@@ -1,13 +1,8 @@
-<!-- HEADER BANNER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Umar%20Akhtar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Developer%20%C2%B7%20Stanford%20PAI%20Instructor%20%C2%B7%20Hackathon%20Mentor&descSize=17&descAlignY=60" width="100%" alt="Umar Akhtar banner"/>
+<img src="header.svg" width="100%" alt="umar@akhtar terminal header"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4FC3F7&center=true&vCenter=true&width=700&lines=Building+AI+products+that+actually+work;Instructor+(Section+Leader)+%40+Stanford+University;10%2B+international+hackathons;Mentor+%7C+Judge+%7C+Guest+Speaker;Python+%7C+Machine+Learning+%7C+LLMs+%7C+React" alt="Typing SVG"/>
-</a>
-
-<br/><br/>
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umar-akhtar-designer/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1F4E9C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://umar-akhtar.netlify.app/)
@@ -47,10 +42,10 @@
         *+x=;-~==+*xo#o*+=~=xxoo*~~~=+ooxx++*=~;+%#+                        Pandas, NumPy, NLP, LLMs
          =xx;-=+++***~;;~;:-~=~-;;--:,;=x*+x*+=;              Web ......... React, Node.js, FastAPI
              -+**=+**+=;:;~=*****+=-~=**x+=x*+=               
-              ~=++==*oo*=+~~=+++=~+**ox*+~=+==:               <b>Projects ──────────────────────────────────────────</b>
-               -==~--===~~~~~---~~=+=+*+--~~-;                Latest ...... MarketPulse AI (AMD Act III)
-                ;-~~~+****xo###%#o#oo#x~~~;,-=                Also ........ EduSense AI, Engineering Studio AI
-                ;=;:;-+xoo###%%%%####+;;:,,~*~                              BizFlow AI, EcoLens AI, FORGE
+              ~=++==*oo*=+~~=+++=~+**ox*+~=+==:               <b>Hackathons ────────────────────────────────────────</b>
+               -==~--===~~~~~---~~=+=+*+--~~-;                Events ...... AMD Developer Hackathon (II, III)
+                ;-~~~+****xo###%#o#oo#x~~~;,-=                              AI Factory, Vultr Agent Rush
+                ;=;:;-+xoo###%%%%####+;;:,,~*~                              OneEarth, Banana Hacks, NASA
                  +=;,,:;=+=~=+*+===-;,..,;+x*~                
                  ~++~;:,,,,,,..,,,,...,:-+xx+~@               <b>Contact ───────────────────────────────────────────</b>
                  ~=+++-;;:,,.......,,,;=*oxx+;@@              Email ....... <a href="mailto:akhtarumar11223@gmail.com">akhtarumar11223@gmail.com</a>
@@ -61,9 +56,10 @@
    ;----~~~~-;-;@@%@@#*x##xx*xxxxxx##oo@@@@@@@@@              
 </pre>
 
+
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -86,111 +82,61 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Recognition & Milestones
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📈 [MarketPulse AI](https://lablab.ai/ai-hackathons/amd-developer-hackathon-act-iii/infinite-builders/marketpulse-ai)
-*AMD Developer Hackathon · Act III*
-
-AI market-intelligence and inventory system for small retailers. ML forecasts demand with uncertainty, an optimizer builds a budget-constrained purchasing plan, and an LLM explains every number without inventing figures.
-
-`Python` `FastAPI` `LightGBM` `LLM`
-
-[Repo →](https://github.com/umar-akhtar-designer/Marketpulse-LLM)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧒 [EduSense AI](https://github.com/umar-akhtar-designer/edusense-ai)
-*AMD Developer Hackathon · Act II*
-
-Multimodal assistant that analyzes classroom videos to surface emotions, behaviour observations and early risk indicators for parents and teachers.
-
-`Next.js` `Fireworks AI` `Computer Vision`
-
-[Repo →](https://github.com/umar-akhtar-designer/edusense-ai)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ [Engineering Studio AI](https://github.com/umar-akhtar-designer/engineering-studio-ai)
-*AI Factory Hackathon*
-
-Multi-agent system with 11 specialized agents that turns a product brief into a full engineering package: designs, code, schematics and compliance docs.
-
-`Python` `FastAPI` `Fireworks AI`
-
-[Repo →](https://github.com/umar-akhtar-designer/engineering-studio-ai)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏢 [BizFlow AI](https://github.com/umar-akhtar-designer/Bizflow-AI)
-*Vultr Agent Rush Hackathon*
-
-Multi-agent business operations: natural-language instructions become verified database writes, with human approval before sensitive actions.
-
-`TypeScript` `Multi-Agent` `Human-in-the-loop`
-
-[Repo →](https://github.com/umar-akhtar-designer/Bizflow-AI)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ♻️ [EcoLens AI](https://github.com/umar-akhtar-designer/Ecolens-AI)
-
-Image-intelligence platform for waste awareness. A local computer-vision model identifies objects, states its uncertainty, and shows a Grad-CAM explanation.
-
-`Python` `Computer Vision` `Grad-CAM` `Streamlit`
-
-[Repo →](https://github.com/umar-akhtar-designer/Ecolens-AI)
-
-</td>
-<td width="50%" valign="top">
-
-### 🧑‍💻 [FORGE](https://github.com/umar-akhtar-designer/FORGE)
-
-AI software engineer: describe a bug in plain words, and it reads the code, finds the cause, writes a fix, runs the tests and checks for security issues.
-
-`Python` `AI Agents` `Repo Intelligence`
-
-[Repo →](https://github.com/umar-akhtar-designer/FORGE)
-
-</td>
-</tr>
-</table>
+| | |
+|---|---|
+|  **Stanford University** | Instructor (Section Leader), Probability for AI |
+|  **Harvard** | CS50P and CS50x certificates, Aspire Leaders Program 2026 (Harvard Business School), featured by Harvard Online |
+|  **NASA** | Galactic Problem Solver, NASA Space Apps Challenge 2026 |
+|  **Mentor** | Open Agent Hackathon 🇺🇸 · Cutie Hack, UC Riverside 🇺🇸 · Ericsson Sustainability Challenge 🇦🇪 · Oslo Sprint 🇳🇴 · Beyond Barriers, Kingston University 🇬🇧 |
+|  **Judge** | Arbiter Hacks V1 · Global AI Builder's Challenge 2026 |
+|  **Guest speaker** | *Implementing a Mini Machine Learning Project* for university students (~93% test accuracy) |
 
 ---
 
-## 🎓 Teaching & Learning in Public
-
-- 🧪 [Implementing a Mini Machine Learning Project](https://github.com/umar-akhtar-designer/Implementing-a-mini-machine-learning-project): Student Placement Prediction (Logistic Regression), built live with university students
-- 💬 [Your First Sentiment Classifier](https://github.com/umar-akhtar-designer/your-first-sentiment-classifier): IMDB review classification with CountVectorizer and Logistic Regression
-- 🎲 [Monopoly Square Simulation](https://github.com/umar-akhtar-designer/Which-Monopoly-square-do-players-land-on-most-): simulating turns from the official rules, tested on 200,000 hidden turns
-
----
-
-## 📊 GitHub Stats
+##  Hackathons & Competitions
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=umar-akhtar-designer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umar-akhtar-designer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=umar-akhtar-designer&theme=tokyonight&hide_border=true" alt="Streak stats"/>
+![AMD](https://img.shields.io/badge/AMD%20Developer%20Hackathon-ACT%20II%20%26%20III-ED1C24?style=for-the-badge)
+![lablab](https://img.shields.io/badge/lablab.ai-AI%20Factory%20%C2%B7%20Vultr%20Agent%20Rush-6C47FF?style=for-the-badge)
+![NASA](https://img.shields.io/badge/NASA-Space%20Apps%20Challenge%202026-0B3D91?style=for-the-badge&logo=nasa&logoColor=white)
+![OneEarth](https://img.shields.io/badge/OneEarth-International%20Hackathon%202026-2E7D32?style=for-the-badge)
+![Banana Hacks](https://img.shields.io/badge/Devpost-Banana%20Hacks-003E54?style=for-the-badge&logo=devpost&logoColor=white)
+![CCC](https://img.shields.io/badge/Cloudflight-Classic%20CCC-F57C00?style=for-the-badge)
+![ICSC](https://img.shields.io/badge/ICSC%202026-Computer%20Science%20Competition-1F4E9C?style=for-the-badge)
 
 </div>
 
 ---
 
-## 💼 Experience
+##  Teaching & Learning in Public
+
+-  [Implementing a Mini Machine Learning Project](https://github.com/umar-akhtar-designer/Implementing-a-mini-machine-learning-project): Student Placement Prediction (Logistic Regression), built live with university students
+-  [Your First Sentiment Classifier](https://github.com/umar-akhtar-designer/your-first-sentiment-classifier): IMDB review classification with CountVectorizer and Logistic Regression
+-  [Monopoly Square Simulation](https://github.com/umar-akhtar-designer/Which-Monopoly-square-do-players-land-on-most-): simulating turns from the official rules, tested on 200,000 hidden turns
+
+---
+
+##  GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=umar-akhtar-designer&theme=tokyonight&hide_border=true&border_radius=12&card_width=900" width="100%" alt="GitHub streak"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=umar-akhtar-designer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umar-akhtar-designer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=umar-akhtar-designer&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=umar-akhtar-designer&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=10" width="100%" alt="GitHub trophies"/>
+
+</div>
+
+---
+
+##  Experience
 
 | Role | Where | When |
 |---|---|---|
@@ -203,20 +149,16 @@ AI software engineer: describe a bug in plain words, and it reads the code, find
 
 ---
 
-## 🎯 Currently
+##  Currently
 
-- 🔭 Deepening my work in machine learning, deep learning and AI agents
-- 🌱 Practicing data structures and algorithms on LeetCode
-- 🤝 Open to AI/ML roles, research collaborations, and speaking, mentoring or judging invitations
-
----
+-  Deepening my work in machine learning, deep learning and AI agents
+-  Practicing data structures and algorithms on LeetCode
+-  Open to AI/ML roles, research collaborations, and speaking, mentoring or judging invitations
 
 <div align="center">
 
-**Learn → Build → Test → Share → Improve**
+<br/>
 
-📫 [akhtarumar11223@gmail.com](mailto:akhtarumar11223@gmail.com) · [LinkedIn](https://www.linkedin.com/in/umar-akhtar-designer/) · [Portfolio](https://umar-akhtar.netlify.app/)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="footer"/>
+<img src="footer.svg" width="100%" alt="Learn, Build, Test, Share, Improve"/>
 
 </div>
