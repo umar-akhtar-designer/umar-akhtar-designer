@@ -59,7 +59,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -82,20 +82,20 @@
 
 ---
 
-## 🏅 Recognition & Milestones
+##  Recognition & Milestones
 
 | | |
 |---|---|
-| 🎓 **Stanford University** | Instructor (Section Leader), Probability for AI |
-| 🏛️ **Harvard** | CS50P and CS50x certificates, Aspire Leaders Program 2026 (Harvard Business School), featured by Harvard Online |
-| 🛰️ **NASA** | Galactic Problem Solver, NASA Space Apps Challenge 2026 |
-| 🤝 **Mentor** | Open Agent Hackathon 🇺🇸 · Cutie Hack, UC Riverside 🇺🇸 · Ericsson Sustainability Challenge 🇦🇪 · Oslo Sprint 🇳🇴 · Beyond Barriers, Kingston University 🇬🇧 |
-| ⚖️ **Judge** | Arbiter Hacks V1 · Global AI Builder's Challenge 2026 |
-| 🎤 **Guest speaker** | *Implementing a Mini Machine Learning Project* for university students (~93% test accuracy) |
+|  **Stanford University** | Instructor (Section Leader), Probability for AI |
+|  **Harvard** | CS50P and CS50x certificates, Aspire Leaders Program 2026 (Harvard Business School), featured by Harvard Online |
+|  **NASA** | Galactic Problem Solver, NASA Space Apps Challenge 2026 |
+|  **Mentor** | Open Agent Hackathon 🇺🇸 · Cutie Hack, UC Riverside 🇺🇸 · Ericsson Sustainability Challenge 🇦🇪 · Oslo Sprint 🇳🇴 · Beyond Barriers, Kingston University 🇬🇧 |
+|  **Judge** | Arbiter Hacks V1 · Global AI Builder's Challenge 2026 |
+|  **Guest speaker** | *Implementing a Mini Machine Learning Project* for university students (~93% test accuracy) |
 
 ---
 
-## 🌍 Hackathons & Competitions
+##  Hackathons & Competitions
 
 <div align="center">
 
@@ -111,15 +111,15 @@
 
 ---
 
-## 🎓 Teaching & Learning in Public
+##  Teaching & Learning in Public
 
-- 🧪 [Implementing a Mini Machine Learning Project](https://github.com/umar-akhtar-designer/Implementing-a-mini-machine-learning-project): Student Placement Prediction (Logistic Regression), built live with university students
-- 💬 [Your First Sentiment Classifier](https://github.com/umar-akhtar-designer/your-first-sentiment-classifier): IMDB review classification with CountVectorizer and Logistic Regression
-- 🎲 [Monopoly Square Simulation](https://github.com/umar-akhtar-designer/Which-Monopoly-square-do-players-land-on-most-): simulating turns from the official rules, tested on 200,000 hidden turns
+-  [Implementing a Mini Machine Learning Project](https://github.com/umar-akhtar-designer/Implementing-a-mini-machine-learning-project): Student Placement Prediction (Logistic Regression), built live with university students
+-  [Your First Sentiment Classifier](https://github.com/umar-akhtar-designer/your-first-sentiment-classifier): IMDB review classification with CountVectorizer and Logistic Regression
+-  [Monopoly Square Simulation](https://github.com/umar-akhtar-designer/Which-Monopoly-square-do-players-land-on-most-): simulating turns from the official rules, tested on 200,000 hidden turns
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -140,7 +140,7 @@
 
 ---
 
-## 💼 Experience
+##  Experience
 
 | Role | Where | When |
 |---|---|---|
@@ -153,11 +153,11 @@
 
 ---
 
-## 🎯 Currently
+##  Currently
 
-- 🔭 Deepening my work in machine learning, deep learning and AI agents
-- 🌱 Practicing data structures and algorithms on LeetCode
-- 🤝 Open to AI/ML roles, research collaborations, and speaking, mentoring or judging invitations
+-  Deepening my work in machine learning, deep learning and AI agents
+-  Practicing data structures and algorithms on LeetCode
+-  Open to AI/ML roles, research collaborations, and speaking, mentoring or judging invitations
 
 <div align="center">
 
